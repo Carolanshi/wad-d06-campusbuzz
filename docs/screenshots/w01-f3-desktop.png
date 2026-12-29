@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)http://127.0.0.1:5500/wad-d06-campusbuzz/web/my-posts.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBuzz | My posts</title>
+    
+    
+<link rel="stylesheet" href="./w01-f3-desktop_files/bootstrap.min.css"><link rel="stylesheet" href="./w01-f3-desktop_files/style.css"></head>
+<body>
+    <!-- Owner: F3 · Review. Task steps: weekly-tasks/week-01-responsive-website/README.md -->
+    <!-- Shared navigation (same on every page). -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="http://127.0.0.1:5500/wad-d06-campusbuzz/web/index.html">CampusBuzz</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="http://127.0.0.1:5500/wad-d06-campusbuzz/web/index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="http://127.0.0.1:5500/wad-d06-campusbuzz/web/buzz.html">Buzz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="http://127.0.0.1:5500/wad-d06-campusbuzz/web/write.html">Write</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="http://127.0.0.1:5500/wad-d06-campusbuzz/web/my-posts.html">My posts</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1>My posts</h1>
+
+        <!-- F3 · step 1: four filter buttons: All, Draft, In review, Published. -->
+        <div class="mb-3">
+            <button class="btn btn-outline-secondary">
+    All
+</button>
+
+<button class="btn btn-outline-secondary">
+    Draft
+</button>
+
+<button class="btn btn-outline-secondary">
+    In review
+</button>
+
+<button class="btn btn-outline-secondary">
+    Published
+</button>
+            
+        </div>
+
+        <!-- F3 · steps 2 and 3: Rahul's 5 posts as cards (Flexbox), newest first, each with a coloured badge
+             (Draft grey, In review amber, Published green):
+             Code Sprint 2026: a 24-hour hackathon this Saturday · Clubs · 8 Dec · 450 words · In review
+             My first React app: three mistakes I made · Tech · 3 Dec · 350 words · Draft (with "View note")
+             Library now open till midnight during exams · Campus life · 13 Nov · 103 words · Published
+             Git in 10 minutes: the six commands I use daily · Tech · 12 Nov · 212 words · Published
+             Cracking the aptitude round: a 4-week plan · Placements · 11 Nov · 285 words · Published
+             Week 2: your JavaScript will fill this div, so keep the id. -->
+<div id="postList">
+
+    <!-- Card 1: In review -->
+    <article class="card p-3 mb-3 d-flex flex-row flex-wrap justify-content-between align-items-center gap-2">
+
+        <div>
+            <h3 class="h5 mb-1">
+                Code Sprint 2026: A 24-hour hackathon this Saturday
+            </h3>
+
+            <p class="text-muted mb-0">
+                Clubs · 8 Dec · 450 words
+            </p>
+        </div>
+
+        <span class="badge bg-warning text-dark">
+            In review
+        </span>
+
+    </article>
+
+
+    <!-- Card 2: Draft -->
+    <article class="card p-3 mb-3 d-flex flex-row flex-wrap justify-content-between align-items-center gap-2">
+
+        <div>
+            <h3 class="h5 mb-1">
+                My first React app: three mistakes I made
+            </h3>
+
+            <p class="text-muted mb-0">
+                Tech · 3 Dec · 350 words
+            </p>
+
+            <a href="http://127.0.0.1:5500/wad-d06-campusbuzz/web/my-posts.html#" class="small">View note</a>
+        </div>
+
+        <span class="badge bg-secondary">
+            Draft
+        </span>
+
+    </article>
+
+
+    <!-- Card 3: Published -->
+    <article class="card p-3 mb-3 d-flex flex-row flex-wrap justify-content-between align-items-center gap-2">
+
+        <div>
+            <h3 class="h5 mb-1">
+                Library now open till midnight during exams
+            </h3>
+
+            <p class="text-muted mb-0">
+                Campus Life · 13 Nov · 103 words
+            </p>
+        </div>
+
+        <span class="badge bg-success">
+            Published
+        </span>
+
+    </article>
+
+
+    <!-- Card 4: Published -->
+    <article class="card p-3 mb-3 d-flex flex-row flex-wrap justify-content-between align-items-center gap-2">
+
+        <div>
+            <h3 class="h5 mb-1">
+                Git in 10 minutes: the six commands I use daily
+            </h3>
+
+            <p class="text-muted mb-0">
+                Tech · 12 Nov · 212 words
+            </p>
+        </div>
+
+        <span class="badge bg-success">
+            Published
+        </span>
+
+    </article>
+
+
+    <!-- Card 5: Published -->
+    <article class="card p-3 mb-3 d-flex flex-row flex-wrap justify-content-between align-items-center gap-2">
+
+        <div>
+            <h3 class="h5 mb-1">
+                Cracking the aptitude round: a 4-week plan
+            </h3>
+
+            <p class="text-muted mb-0">
+                Placements · 11 Nov · 285 words
+            </p>
+        </div>
+
+        <span class="badge bg-success">
+            Published
+        </span>
+
+    </article>
+
+</div>
+    </main>
+
+    <footer class="container py-3">
+        <p>CampusBuzz · WAD Capstone</p>
+    </footer>
+
+    <!-- Bootstrap's own script powers the ☰ menu (and, from Week 2, the modal and collapse). -->
+    <script src="./w01-f3-desktop_files/bootstrap.bundle.min.js.download"></script>
+    <!-- Week 2: add js/data.js, js/helpers.js and your own script file here. -->
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>

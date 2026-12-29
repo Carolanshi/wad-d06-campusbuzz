@@ -35,8 +35,22 @@
 
         <!-- F3 · step 1: four filter buttons: All, Draft, In review, Published. -->
         <div class="mb-3">
-            <!-- TODO -->
-        </div>
+            <button class="btn btn-outline-secondary">
+    All
+</button>
+
+<button class="btn btn-outline-secondary">
+    Draft
+</button>
+
+<button class="btn btn-outline-secondary">
+    In review
+</button>
+
+<button class="btn btn-outline-secondary">
+    Published
+</button>
+</div>
 
         <!-- F3 · steps 2 and 3: Rahul's 5 posts as cards (Flexbox), newest first, each with a coloured badge
              (Draft grey, In review amber, Published green):
@@ -46,9 +60,57 @@
              Git in 10 minutes: the six commands I use daily · Tech · 12 Nov · 212 words · Published
              Cracking the aptitude round: a 4-week plan · Placements · 11 Nov · 285 words · Published
              Week 2: your JavaScript will fill this div, so keep the id. -->
-        <div id="postList">
-            <!-- TODO: 5 post cards -->
+
+<div id="postList">
+
+    <!-- Card 1: In review -->
+    <article class="card p-3 mb-3 d-flex flex-row flex-wrap justify-content-between align-items-center gap-2">
+        <div>
+            <h3 class="h5 mb-1">Code Sprint 2026: a 24-hour hackathon this Saturday</h3>
+            <p class="text-muted mb-0">Clubs · 8 Dec · 450 words</p>
         </div>
+        <span class="badge bg-warning text-dark">In review</span>
+    </article>
+
+    <!-- Card 2: Draft -->
+    <article class="card p-3 mb-3 d-flex flex-row flex-wrap justify-content-between align-items-center gap-2">
+        <div>
+            <h3 class="h5 mb-1">My first React app: three mistakes I made</h3>
+            <p class="text-muted mb-0">Tech · 3 Dec · 350 words</p>
+            <a href="#" class="small">View note</a>
+        </div>
+        <span class="badge bg-secondary">Draft</span>
+    </article>
+
+    <!-- Card 3: Published -->
+    <article class="card p-3 mb-3 d-flex flex-row flex-wrap justify-content-between align-items-center gap-2">
+        <div>
+            <h3 class="h5 mb-1">Library now open till midnight during exams</h3>
+            <p class="text-muted mb-0">Campus life · 13 Nov · 103 words</p>
+        </div>
+        <span class="badge bg-success">Published</span>
+    </article>
+
+    <!-- Card 4: Published -->
+    <article class="card p-3 mb-3 d-flex flex-row flex-wrap justify-content-between align-items-center gap-2">
+        <div>
+            <h3 class="h5 mb-1">Git in 10 minutes: the six commands I use daily</h3>
+            <p class="text-muted mb-0">Tech · 12 Nov · 212 words</p>
+        </div>
+        <span class="badge bg-success">Published</span>
+    </article>
+
+    <!-- Card 5: Published -->
+    <article class="card p-3 mb-3 d-flex flex-row flex-wrap justify-content-between align-items-center gap-2">
+        <div>
+            <h3 class="h5 mb-1">Cracking the aptitude round: a 4-week plan</h3>
+            <p class="text-muted mb-0">Placements · 11 Nov · 285 words</p>
+        </div>
+        <span class="badge bg-success">Published</span>
+    </article>
+
+</div>
+
     </main>
 
     <footer class="container py-3">

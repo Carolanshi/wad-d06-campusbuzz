@@ -5,7 +5,8 @@ Example: `W4 · F2 · Ananya: POST /api/posts saves a draft with addExtras (a1b2
 
 | Week | Topic | F1 · Read | F2 · Write | F3 · Review |
 | --- | --- | --- | --- | --- |
-| 1 | Responsive pages | | | |
+| 1 | Responsive pages | | |Built responsive My Posts page with five
+article cards, status badges and filter buttons. |
 | 2 | JavaScript and DOM | | | |
 | 3 | ES6+ and fetch · **Checkpoint 1** | | | |
 | 4 | Express API | | | |
